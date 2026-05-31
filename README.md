@@ -1,11 +1,34 @@
-<div align="center">
+# Shadow
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Overview
+Shadow is a privacy-aware public safety platform designed to balance security and personal privacy in a hyperconnected world.
 
-  <h1>Built with AI Studio</h2>
+## Problem Statement
+How can technology improve public safety without compromising individual privacy?
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Solution
+Shadow provides emergency assistance tools, evidence preservation, privacy controls, and transparent data-sharing mechanisms that allow users to stay protected while maintaining control over their personal information.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Features
+- Smart SOS System
+- Emergency Alert Dashboard
+- Evidence Vault
+- Safe Phrase Trigger
+- Nearby Safe Zones
+- Privacy Meter
+- Privacy vs Safety Analytics
 
-</div>
+## Tech Stack
+- React.js
+- Tailwind CSS
+- Supabase
+- Vercel
+
+## Team Members
+- Your Name
+- Teammate 1
+- Teammate 2
+- Teammate 3
+
+## Vision
+Safety should never require sacrificing privacy. Shadow demonstrates how both can coexist through transparent and ethical technology.
