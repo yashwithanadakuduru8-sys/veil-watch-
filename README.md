@@ -25,10 +25,10 @@ Shadow provides emergency assistance tools, evidence preservation, privacy contr
 - Vercel
 
 ## Team Members
-- Your Name
-- Teammate 1
-- Teammate 2
-- Teammate 3
+- N.Yashwitha
+- P.Jaahnavi
+- P.Gnaneshwar
+- G.Aditya
 
 ## Vision
 Safety should never require sacrificing privacy. Shadow demonstrates how both can coexist through transparent and ethical technology.
