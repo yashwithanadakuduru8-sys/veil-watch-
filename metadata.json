@@ -1,0 +1,10 @@
+{
+  "name": "Remix: VeilWatch",
+  "description": "A privacy-first civic safety platform using anonymized AI and consent-based data to protect cities without compromising freedom.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
